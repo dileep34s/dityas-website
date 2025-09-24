@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ditya's Learning World 🌸</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="welcome-header">
+            <img src="diditya.jpg" alt="Photo of Ditya" class="ditya-photo">
+            <h1 class="welcome-title">Hi Ditya! 🌸</h1>
+            <h2 class="welcome-subtitle">Let's Learn and Play 🎉</h2>
+        </header>
+        
+        <main class="main-menu">
+            <div class="menu-buttons">
+                <button class="menu-btn english-btn" onclick="goToSection('english')">
+                    <span class="btn-icon">📖</span>
+                    <span class="btn-text">English</span>
+                    <div class="btn-sparkle">✨</div>
+                </button>
+                
+                <button class="menu-btn maths-btn" onclick="goToSection('maths')">
+                    <span class="btn-icon">➕</span>
+                    <span class="btn-text">Maths</span>
+                    <div class="btn-sparkle">✨</div>
+                </button>
+            </div>
+        </main>
+        
+        <footer class="footer">
+            <div class="floating-elements">
+                <div class="float-emoji">🌈</div>
+                <div class="float-emoji">⭐</div>
+                <div class="float-emoji">🦋</div>
+                <div class="float-emoji">🌻</div>
+            </div>
+        </footer>
+    </div>
+    
+    <script src="common.js"></script>
+    <script>
+        function goToSection(section) {
+            playClickSound();
+            showFeedback(`Let's go to ${section}! 🎉`);
+            setTimeout(() => {
+                window.location.href = `${section}.html`;
+            }, 1000);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Learning - Ditya's Learning World 📖</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="section-container">
+        <header class="section-header">
+            <h1 class="section-title">English Learning 📖</h1>
+            <button class="home-btn" onclick="goHome()">🏠 Home</button>
+            <div class="settings-container" style="margin-top: 15px; text-align: center;">
+                <label for="voice-select" style="font-size: 1.2rem; color: #555; font-weight: bold; margin-right: 10px;">Choose a Voice:</label>
+                <select id="voice-select" style="padding: 8px; border-radius: 10px; border: 2px solid #ddd; font-family: 'Comic Neue', cursive; font-size: 1rem; cursor: pointer;"></select>
+            </div>
+        </header>
+
+        <nav class="tab-nav">
+            <button class="tab-btn active" onclick="showTab('phonics-tab')">🔤 Phonics</button>
+            <button class="tab-btn" onclick="showTab('words-menu')">📝 Words</button>
+            <button class="tab-btn" onclick="showTab('sentences-menu')">📚 Sentences</button>
+            <button class="tab-btn" onclick="showTab('flashcards-tab')">🎴 Flashcards</button>
+        </nav>
+
+        <div id="phonics-tab" class="tab-content active">
+            <section class="activity-section">
+                <h2 class="activity-title">🔤 Phonics A-Z</h2>
+                <p class="text-center mb-20">Click on each letter to hear its sound!</p>
+                <div class="activity-grid phonics-grid" id="phonics-grid"></div>
+            </section>
+        </div>
+        
+        <div id="words-menu" class="tab-content hidden">
+            <section class="activity-section">
+                <h2 class="activity-title">📝 Word Practice</h2>
+                <p class="text-center mb-20">Choose a word length to practice!</p>
+                <div class="activity-grid">
+                    <button class="menu-btn word-menu-btn" onclick="showTab('two-letter-words-tab')">
+                        <span class="btn-text">2-Letter Words</span>
+                    </button>
+                    <button class="menu-btn word-menu-btn" onclick="showTab('three-letter-words-tab')">
+                        <span class="btn-text">3-Letter Words</span>
+                    </button>
+                    <button class="menu-btn word-menu-btn" onclick="showTab('four-letter-words-tab')">
+                        <span class="btn-text">4-Letter Words</span>
+                    </button>
+                    <button class="menu-btn word-menu-btn" onclick="showTab('five-letter-words-tab')">
+                        <span class="btn-text">5-Letter Words</span>
+                    </button>
+                </div>
+            </section>
+        </div>
+
+        <div id="two-letter-words-tab" class="tab-content hidden">
+            <section class="activity-section">
+                <button class="back-btn" onclick="showTab('words-menu')">⬅️ Back</button>
+                <h2 class="activity-title">2-Letter Words</h2>
+                <div class="activity-grid word-grid" id="two-letter-words"></div>
+            </section>
+        </div>
+
+        <div id="three-letter-words-tab" class="tab-content hidden">
+            <section class="activity-section">
+                <button class="back-btn" onclick="showTab('words-menu')">⬅️ Back</button>
+                <h2 class="activity-title">3-Letter Words</h2>
+                <div class="activity-grid word-grid" id="three-letter-words"></div>
+            </section>
+        </div>
+
+        <div id="four-letter-words-tab" class="tab-content hidden">
+            <section class="activity-section">
+                <button class="back-btn" onclick="showTab('words-menu')">⬅️ Back</button>
+                <h2 class="activity-title">4-Letter Words</h2>
+                <div class="activity-grid word-grid" id="four-letter-words"></div>
+            </section>
+        </div>
+        
+        <div id="five-letter-words-tab" class="tab-content hidden">
+            <section class="activity-section">
+                <button class="back-btn" onclick="showTab('words-menu')">⬅️ Back</button>
+                <h2 class="activity-title">5-Letter Words</h2>
+                <div class="activity-grid word-grid" id="five-letter-words"></div>
+            </section>
+        </div>
+
+        <div id="sentences-menu" class="tab-content hidden">
+            <section class="activity-section">
+                <h2 class="activity-title">📚 Sentence Practice</h2>
+                <p class="text-center mb-20">Choose a sentence type to practice!</p>
+                <div class="activity-grid">
+                    <button class="menu-btn sentence-menu-btn" onclick="showTab('simple-sentences-tab')">
+                        <span class="btn-text">Simple Sentences</span>
+                    </button>
+                    <button class="menu-btn sentence-menu-btn" onclick="showTab('picture-sentences-tab')">
+                        <span class="btn-text">Picture Sentences</span>
+                    </button>
+                </div>
+            </section>
+        </div>
+
+        <div id="simple-sentences-tab" class="tab-content hidden">
+            <section class="activity-section">
+                <button class="back-btn" onclick="showTab('sentences-menu')">⬅️ Back</button>
+                <h2 class="activity-title">Simple Sentences</h2>
+                <div class="activity-grid word-grid" id="simple-sentences"></div>
+            </section>
+        </div>
+
+        <div id="picture-sentences-tab" class="tab-content hidden">
+            <section class="activity-section">
+                <button class="back-btn" onclick="showTab('sentences-menu')">⬅️ Back</button>
+                <h2 class="activity-title">Picture Sentences</h2>
+                <div class="activity-grid word-grid" id="picture-sentences"></div>
+            </section>
+        </div>
+
+        <div id="flashcards-tab" class="tab-content hidden">
+            <section class="activity-section">
+                <h2 class="activity-title">🎴 Interactive Flashcards</h2>
+                <p class="text-center mb-20">Click on the flashcards to see words, pictures, and hear sounds!</p>
+                <div id="flashcard-container">
+                    <button class="activity-btn operation-btn" id="start-flashcards-btn" onclick="startFlashcards()">
+                        Start Flashcards! 🎴
+                    </button>
+                    <div id="flashcard-display" class="hidden"></div>
+                    <div class="text-center flashcard-controls">
+                        <button class="home-btn hidden" id="next-flashcard" onclick="nextFlashcard()">
+                            Next Card ➡️
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="common.js"></script>
+    <script src="english.js"></script>
+</body>
+</html>

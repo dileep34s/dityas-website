@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maths Learning - Ditya's Learning World ➕</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="section-container">
+        <header class="section-header">
+            <h1 class="section-title">Maths Learning ➕</h1>
+            <button class="home-btn" onclick="goHome()">🏠 Home</button>
+            <div class="progress-display">
+                <span id="overall-progress">Progress: 0%</span>
+            </div>
+        </header>
+
+        <section class="activity-section">
+            <h2 class="activity-title">🔢 Numbers to 100</h2>
+            <div class="topic-grid">
+                <button class="topic-btn" onclick="startTopic('numbers-basic')">
+                    <span class="topic-icon">🔢</span>
+                    <span class="topic-title">Numbers to 100</span>
+                    <span class="topic-progress" id="progress-numbers-basic">0/100</span>
+                </button>
+                <button class="topic-btn" onclick="startTopic('counting-objects')">
+                    <span class="topic-icon">🧮</span>
+                    <span class="topic-title">Counting Objects</span>
+                    <span class="topic-progress" id="progress-counting-objects">0/100</span>
+                </button>
+                <button class="topic-btn" onclick="startTopic('comparing-ordering')">
+                    <span class="topic-icon">⚖️</span>
+                    <span class="topic-title">Comparing & Ordering</span>
+                    <span class="topic-progress" id="progress-comparing-ordering">0/100</span>
+                </button>
+                <button class="topic-btn" onclick="startTopic('number-words')">
+                    <span class="topic-icon">📝</span>
+                    <span class="topic-title">Numbers in Words</span>
+                    <span class="topic-progress" id="progress-number-words">0/100</span>
+                </button>
+                <button class="topic-btn" onclick="startTopic('fractions-numbers')">
+                    <span class="topic-icon">🍰</span>
+                    <span class="topic-title">Fractions of Numbers</span>
+                    <span class="topic-progress" id="progress-fractions-numbers">0/100</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="activity-section">
+            <h2 class="activity-title">📐 Geometry</h2>
+            <div class="topic-grid">
+                <button class="topic-btn" onclick="startTopic('3d-shapes')">
+                    <span class="topic-icon">🎲</span>
+                    <span class="topic-title">3D Shapes</span>
+                    <span class="topic-progress" id="progress-3d-shapes">0/100</span>
+                </button>
+                <button class="topic-btn" onclick="startTopic('2d-shapes')">
+                    <span class="topic-icon">🔺</span>
+                    <span class="topic-title">2D Shapes & Symmetry</span>
+                    <span class="topic-progress" id="progress-2d-shapes">0/100</span>
+                </button>
+                <button class="topic-btn" onclick="startTopic('fractions-shapes')">
+                    <span class="topic-icon">🍕</span>
+                    <span class="topic-title">Fractions of Shapes</span>
+                    <span class="topic-progress" id="progress-fractions-shapes">0/100</span>
+                </button>
+                <button class="topic-btn" onclick="startTopic('angles-turns')">
+                    <span class="topic-icon">🔄</span>
+                    <span class="topic-title">Angles & Turns</span>
+                    <span class="topic-progress" id="progress-angles-turns">0/100</span>
+                </button>
+                <button class="topic-btn" onclick="startTopic('circles')">
+                    <span class="topic-icon">⭕</span>
+                    <span class="topic-title">Circles</span>
+                    <span class="topic-progress" id="progress-circles">0/100</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="activity-section">
+            <h2 class="activity-title">📏 Measures</h2>
+            <div class="topic-grid">
+                <button class="topic-btn" onclick="startTopic('length')">
+                    <span class="topic-icon">📏</span>
+                    <span class="topic-title">Length</span>
+                    <span class="topic-progress" id="progress-length">0/100</span>
+                </button>
+                <button class="topic-btn" onclick="startTopic('measuring-lines')">
+                    <span class="topic-icon">📐</span>
+                    <span class="topic-title">Drawing & Measuring Lines</span>
+                    <span class="topic-progress" id="progress-measuring-lines">0/100</span>
+                </button>
+                <button class="topic-btn" onclick="startTopic('mass-temperature')">
+                    <span class="topic-icon">⚖️</span>
+                    <span class="topic-title">Mass & Temperature</span>
+                    <span class="topic-progress" id="progress-mass-temperature">0/100</span>
+                </button>
+                <button class="topic-btn" onclick="startTopic('capacity')">
+                    <span class="topic-icon">🥤</span>
+                    <span class="topic-title">Capacity</span>
+                    <span class="topic-progress" id="progress-capacity">0/100</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="activity-section">
+            <h2 class="activity-title">📊 Statistics</h2>
+            <div class="topic-grid">
+                <button class="topic-btn" onclick="startTopic('carroll-diagrams')">
+                    <span class="topic-icon">📋</span>
+                    <span class="topic-title">Carroll Diagrams & Tally Charts</span>
+                    <span class="topic-progress" id="progress-carroll-diagrams">0/100</span>
+                </button>
+                <button class="topic-btn" onclick="startTopic('venn-diagrams')">
+                    <span class="topic-icon">⭕</span>
+                    <span class="topic-title">Venn Diagrams & Tables</span>
+                    <span class="topic-progress" id="progress-venn-diagrams">0/100</span>
+                </button>
+                <button class="topic-btn" onclick="startTopic('pictograms')">
+                    <span class="topic-icon">📈</span>
+                    <span class="topic-title">Pictograms & Block Graphs</span>
+                    <span class="topic-progress" id="progress-pictograms">0/100</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="activity-section">
+            <h2 class="activity-title">🧮 Working with Numbers to 100</h2>
+            <div class="topic-grid">
+                <button class="topic-btn" onclick="startTopic('addition')">
+                    <span class="topic-icon">➕</span>
+                    <span class="topic-title">Addition</span>
+                    <span class="topic-progress" id="progress-addition">0/100</span>
+                </button>
+                <button class="topic-btn" onclick="startTopic('subtraction')">
+                    <span class="topic-icon">➖</span>
+                    <span class="topic-title">Subtraction</span>
+                    <span class="topic-progress" id="progress-subtraction">0/100</span>
+                </button>
+                <button class="topic-btn" onclick="startTopic('multiplication')">
+                    <span class="topic-icon">✖️</span>
+                    <span class="topic-title">Multiplication</span>
+                    <span class="topic-progress" id="progress-multiplication">0/100</span>
+                </button>
+                <button class="topic-btn" onclick="startTopic('division')">
+                    <span class="topic-icon">➗</span>
+                    <span class="topic-title">Division</span>
+                    <span class="topic-progress" id="progress-division">0/100</span>
+                </button>
+                <button class="topic-btn" onclick="startTopic('two-digit-addition')">
+                    <span class="topic-icon">🔢</span>
+                    <span class="topic-title">Adding 2-Digit Numbers</span>
+                    <span class="topic-progress" id="progress-two-digit-addition">0/100</span>
+                </button>
+                <button class="topic-btn" onclick="startTopic('two-digit-subtraction')">
+                    <span class="topic-icon">🔢</span>
+                    <span class="topic-title">Subtracting 2-Digit Numbers</span>
+                    <span class="topic-progress" id="progress-two-digit-subtraction">0/100</span>
+                </button>
+                <button class="topic-btn" onclick="startTopic('connecting-operations')">
+                    <span class="topic-icon">🔗</span>
+                    <span class="topic-title">Connecting Addition & Subtraction</span>
+                    <span class="topic-progress" id="progress-connecting-operations">0/100</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="activity-section">
+            <h2 class="activity-title">💰 Money</h2>
+            <div class="topic-grid">
+                <button class="topic-btn" onclick="startTopic('money')">
+                    <span class="topic-icon">💰</span>
+                    <span class="topic-title">Money & Coins</span>
+                    <span class="topic-progress" id="progress-money">0/100</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="activity-section">
+            <h2 class="activity-title">🕐 Time</h2>
+            <div class="topic-grid">
+                <button class="topic-btn" onclick="startTopic('telling-time')">
+                    <span class="topic-icon">🕐</span>
+                    <span class="topic-title">Telling the Time</span>
+                    <span class="topic-progress" id="progress-telling-time">0/100</span>
+                </button>
+                <button class="topic-btn" onclick="startTopic('time-calendar')">
+                    <span class="topic-icon">📅</span>
+                    <span class="topic-title">Units of Time & Calendar</span>
+                    <span class="topic-progress" id="progress-time-calendar">0/100</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="activity-section">
+            <h2 class="activity-title">🎨 Pattern and Probability</h2>
+            <div class="topic-grid">
+                <button class="topic-btn" onclick="startTopic('patterns-probability')">
+                    <span class="topic-icon">🎨</span>
+                    <span class="topic-title">Pattern & Probability</span>
+                    <span class="topic-progress" id="progress-patterns-probability">0/100</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="activity-section">
+            <h2 class="activity-title">🔄 Symmetry, Position and Movement</h2>
+            <div class="topic-grid">
+                <button class="topic-btn" onclick="startTopic('symmetry-position')">
+                    <span class="topic-icon">🔄</span>
+                    <span class="topic-title">Symmetry, Position & Movement</span>
+                    <span class="topic-progress" id="progress-symmetry-position">0/100</span>
+                </button>
+            </div>
+        </section>
+
+        <div id="quiz-container" class="hidden">
+            <div class="quiz-header">
+                <h3 id="quiz-title">Quiz Title</h3>
+                <div class="quiz-progress">
+                    <span id="question-counter">Question 1 of 100</span>
+                    <div class="progress-bar">
+                        <div id="progress-fill" class="progress-fill"></div>
+                    </div>
+                    <span id="quiz-score">Score: 0/0</span>
+                </div>
+                <button class="close-quiz-btn" onclick="closeQuiz()">✖️ Close</button>
+            </div>
+            
+            <div class="quiz-content">
+                <div id="quiz-question-container">
+                    </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="common.js"></script>
+    <script src="maths-data.js"></script>
+    <script src="maths.js"></script>
+</body>
+</html>
